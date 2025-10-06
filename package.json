@@ -1,0 +1,42 @@
+{
+  "name": "life-insurances",
+  "version": "1.0.0",
+  "description": "A simple CAP project.",
+  "repository": "<Add your repository here>",
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "@cap-js-community/odata-v2-adapter": "^1.14.4",
+    "@cap-js/hana": "^1",
+    "@cap-js/sdm": "^1.5.0",
+    "@sap/cds": "^8",
+    "bcryptjs": "^3.0.2",
+    "express": "^4",
+    "jsonwebtoken": "^9.0.2",
+    "nodemailer": "^7.0.3"
+  },
+  "devDependencies": {
+    "@cap-js/cds-types": "^0.9.0",
+    "@cap-js/sqlite": "^1",
+    "cds-plugin-ui5": "^0.13.0",
+    "@sap/cds-dk": "^8",
+    "rimraf": "^5.0.5",
+    "mbt": "^1.2.29"
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "watch-myapp": "cds watch --open myapp/index.html?sap-ui-xx-viewCache=false --livereload false",
+    "undeploy": "cf undeploy life-insurances --delete-services --delete-service-keys --delete-service-brokers",
+    "build": "rimraf resources mta_archives && mbt build --mtar archive",
+    "deploy": "cf deploy mta_archives/archive.mtar --retries 1",
+    "start:debug": "npx -n=\"--inspect\" cds run"
+  },
+  "cds": {
+    "sql": {
+      "native_hana_associations": false
+    }
+  },
+  "workspaces": [
+    "app/*"
+  ]
+}

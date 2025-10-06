@@ -1,0 +1,1210 @@
+.darkBackground {
+    background-color: #ffffe3;
+}
+ 
+.pageTitle {
+    font-size: 25px;
+    font-weight: bold;
+    color: #808034;
+    margin-top: 0.5px;
+    margin-bottom: 1px;
+    font-family: 'Times New Roman', Times, serif, sans-serif;
+}
+ 
+.loginContainer {
+    align-items: center;
+    justify-content: center;
+    padding-top: 2 rem !important;
+ 
+}
+ 
+.formBox {
+    width: 370px;
+    height: 500px;
+    transition: opacity 0.4s ease-in-out;
+    background-color: #dbd4ff;
+    padding: 50px;
+    border-radius: 12px;
+    border: 2px solid #eaf1f1;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+ 
+.fadeIn {
+    animation: fadeIn 0.4s ease-in-out;
+}
+ 
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+ 
+    to {
+        opacity: 1;
+    }
+}
+ 
+.logo {
+    display: block;
+    margin: 0 auto 30px;
+    width: 80px;
+    width: 80px;
+}
+ 
+.loginTitle {
+    text-align: center;
+    margin-bottom: 8px;
+    font-size: 18px;
+    font-weight: bold;
+}
+ 
+.inputField {
+    margin-bottom: 8px;
+    height: 2rem;
+    font-size: 0.95rem;
+}
+ 
+.checkbox {
+    margin: 10px 0;
+    font-size: 0.95rem;
+}
+ 
+.loginButton {
+    width: 100%;
+    margin-top: 10px;
+    height: 2.2rem;
+    font-size: 1rem;
+}
+ 
+.link {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+ 
+::placeholder {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #6c757d;
+    font-size: 1rem;
+    opacity: 0.8;
+    /* Slight transparency for a modern touch */
+}
+ 
+.sapUiSmallMargin left-img {
+    padding-left: 0.2rem !important;
+    padding-top: 2 rem !important;
+}
+ 
+.sapUiSmallMargin {
+    height: 20px !important;
+    font-size: 18px !important;
+    padding-left: 0.2rem !important;
+    padding-top: 0.5rem !important;
+    padding-bottom: 0.5rem !important;
+}
+
+/* .customToolbarHeight {
+    height: 3rem !important;
+    padding-top: 1rem !important;
+    padding-bottom: 0.2rem !important;
+} */
+
+/*home page*/
+.logoTitleBox {
+    justify-content: center;
+    gap: 1px;
+    padding-left: 0.1rem;
+    align-items: center;
+} 
+
+.logoTitleText {
+    font-size: 20px;
+    font-weight: bold;
+    margin-left: 4px;
+    color: #8d106e !important;
+    /* Dark purple */
+    padding-left: 0.2rem;
+    padding-right: 0.1rem;
+    padding-top: 1.2rem;
+    padding-bottom: 1rem;
+    line-height: 1.5;
+}
+ 
+.navButtonsBox {
+    color: rgb(218, 134, 134);
+    padding-left: 10rem;
+    margin-left: 6px;
+    font-size: 1.3rem;
+    gap: 4rem;
+}
+ 
+/*home page*/
+ 
+.fullPageBackground {
+    background-color: white;
+    /* Light background for the whole page */
+}
+ 
+.welcomeText {
+    color: #8d106e;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-align: center;
+}
+ 
+.welcomeBox {
+    background-color: rgb(180, 40, 40);
+    /* Light blue background */
+    padding: 10px;
+}
+ 
+.carouselItem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+ 
+.imageCarousel {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 1s ease-in-out;
+ 
+}
+ 
+.carouselCaption {
+    position: absolute;
+    top: 70%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+ 
+.footerContainer {
+    background-color: rgb(201, 226, 238);
+    /* color: rgb(31, 3, 3); */
+    /* This will make the text white */
+    padding: 10px;
+}
+ 
+.footerLink {
+    color: rgb(214, 216, 243) !important;
+    /* Ensures links and copyright text are white */
+}
+ 
+.footerCopyright {
+    color:  rgb(207, 227, 240) !important;
+
+    /* Ensures links and copyright text are white */
+}
+ 
+.footerLinksBox,
+.footerCopyrightBox {
+    background-color: rgb(207, 227, 240) !important;
+}
+ 
+ 
+.quoteSection {
+    position: relative;
+    width: 100%;
+    height: 400px;
+}
+ 
+.quoteImage {
+    width: 100%;
+    height: 100%;
+}
+ 
+ 
+.quoteOverlayText {
+    position: absolute;
+    bottom: 20%;
+    left: 40%;
+    transform: translate(-50%, -70%);
+    color: rgb(26, 2, 2);
+    font-size: 18px;
+    font-weight: bold;
+    text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.7);
+}
+
+.sapMCrslBulleted
+{
+    background-color: white;
+}
+
+.sapMCrslControlsNoArrows 
+.sapMCrslControlsBackground-Solid 
+.sapMCrslControlsBorder-Solid 
+.sapMCrslControlsBottom{
+    background-color: transparent !important;
+}
+
+.customToolbarHeight {
+    height: 3rem !important;
+    padding-top: 1rem !important;
+    padding-bottom: 0.2rem !important;
+    background-color: rgb(207, 227, 240);
+}
+ 
+ 
+.carouselImage {
+    width: 150%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 1s ease-in-out;
+ 
+}
+ 
+.carouselCaption {
+    position: absolute;
+    top: 70%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+ 
+ 
+ 
+ 
+.footerContainer {
+    background-color: rgb(201, 226, 238);
+    color: rgb(31, 3, 3);
+    /* This will make the text white */
+    padding: 10px;
+}
+ 
+.footerLink {
+    color: rgb(67, 78, 226) !important;
+    /* Ensures links and copyright text are white */
+}
+ 
+.footerCopyright {
+    color: rgb(67, 78, 226) !important;
+    
+    /* Ensures links and copyright text are white */
+}
+ 
+.footerLinksBox,
+footerCopyrightBox. {
+    background-color: rgb(207, 227, 240);
+}
+ 
+ 
+.quoteSection {
+    position: relative;
+    width: 100%;
+    height: 400px;
+}
+ 
+.quoteImage {
+    width: 100%;
+    height: 100%;
+}
+ 
+ 
+.quoteOverlayText {
+    position: absolute;
+    bottom: 20%;
+    left: 40%;
+    transform: translate(-50%, -70%);
+    color: rgb(26, 2, 2);
+    font-size: 18px;
+    font-weight: bold;
+    text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.7);
+}
+ 
+/* view policy page css*/
+ 
+.policyCard {
+    width: 90%;
+    max-width: 500px;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+    background-color: #dbd4ff;
+    transition: transform 0.3s ease;
+}
+ 
+ 
+.cardHeader {
+    margin-bottom: 10px;
+    gap: 10px;
+}
+ 
+.cardTitle {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #808034;
+    /* A warm highlight color */
+    margin-bottom: 10px;
+    font-family: "Georgia", "Times New Roman", serif;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.4);
+    letter-spacing: 0.5px;
+}
+ 
+.viewpolicypg {
+    background-color: #ffffe3;
+}
+ 
+.bgWholeLife {
+    background-image: url("images/life-icon.png");
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    padding: 16px;
+    color: white;
+}
+ 
+ 
+ 
+.bgEndowment {
+    background-image: url("images/endowment-icon.png");
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    padding: 16px;
+    color: white;
+}
+ 
+.bgDefault {
+    background-color: #f5f5f5;
+    border-radius: 10px;
+    padding: 16px;
+}
+ 
+.highlightText {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #274479;
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 6px 10px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    font-family: "Segoe UI", "Roboto", sans-serif;
+    line-height: 1.4;
+}
+ 
+.buttoncolor {
+    color: #808034;
+}
+ 
+ 
+/* === Header Bar Styling === */
+.box {
+    background-color: #00264d !important;
+    color: white !important;
+}
+ 
+.box .sapMBarLeft,
+.box .sapMBarRight,
+.box .sapMBarMiddle {
+    text-align: center !important;
+}
+ 
+.box .sapMBtnInner {
+    color: white !important;
+ 
+}
+ 
+.box .sapMBtnInner {
+    background-color: transparent !important;
+}
+ 
+.mybuttonspacing {
+    margin-right: 50px;
+}
+ 
+.customMargin {
+    margin-bottom: 25px;
+}
+ 
+.formContainer {
+    margin-bottom: 25px;
+}
+ 
+.customInput .sapMInputBaseContentWrapper::placeholder {
+    color: blue !important;
+    opacity: 1;
+}
+ 
+.customLabel {
+    width: 180px;
+ 
+}
+ 
+.subHeader {
+    text-align: center !important;
+    font-size: large !important;
+}
+ 
+.headerTitle {
+    text-align: center !important;
+    color: white !important;
+}
+ 
+ 
+/* mypolicies styles - revised version */
+ 
+/* Page Background */
+.customPage {
+    background-color: #f4f6f8;
+    font-family: "72", "72full", Arial, sans-serif;
+}
+ 
+/* Navbar Container */
+.customNavbar {
+    margin: 1rem;
+    padding: 1rem;
+}
+ 
+/* Card List Layout */
+ 
+/* Horizontal Card List Layout */
+.customCardList {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    /* Prevent wrapping to new lines */
+    gap: 1.5rem;
+    padding: 1rem;
+    overflow-x: auto;
+    /* Enable horizontal scrolling */
+    background: transparent;
+    border: none;
+    scroll-snap-type: x mandatory;
+}
+ 
+/* Card Styling */
+.customCard {
+    background-color: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    padding: 1.5rem;
+    min-width: 320px;
+    max-width: 400px;
+    flex: 0 0 auto;
+    /* Prevent shrinking */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    border-left: 6px solid transparent;
+    scroll-snap-align: start;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+ 
+/* Hover Effect */
+.customCard:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+}
+ 
+ 
+ 
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .customCard {
+        flex: 1 1 100%;
+    }
+}
+ 
+.left-img {
+    margin: left;
+}
+ 
+ 
+.loginContainer {
+    align-items: center;
+    justify-content: center;
+}
+ 
+.bgTerm {
+    background-image: url("images/term-icon.png");
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    padding: 16px;
+    color: white;
+}
+ 
+/* === Header Bar Styling === */
+.box {
+    background-color: #dbd4ff !important;
+    color: white !important;
+}
+ 
+.box .sapMBarLeft,
+.box .sapMBarRight,
+.box .sapMBarMiddle {
+    text-align: center !important;
+}
+ 
+.box .sapMBtnInner {
+    color: white !important;
+ 
+}
+ 
+.box .sapMBtnInner {
+    background-color: transparent !important;
+}
+ 
+.mybuttonspacing {
+    margin-right: 60px;
+}
+ 
+.customMargin1 {
+    margin-bottom: 20px;
+}
+ 
+.formContainer1 {
+    margin-bottom: 5px;
+}
+ 
+.customInput1 .sapMInputBaseContentWrapper::placeholder {
+    color: blue !important;
+ 
+ 
+    opacity: 1;
+}
+ 
+.sapUiSmallMargin1 .center {
+    height: fit-content !important;
+   
+}
+ 
+.customLabel1 {
+    width: 200px;
+    color: black !important;
+}
+.documentLabel1{
+    color: black !important;
+}
+ 
+.subHeader1 {
+    text-align: center !important;
+    font-size: x-large !important;
+    font-weight: bold !important;
+    color: rgb(1, 1, 19)important;
+}
+ 
+ 
+.customPage1 {
+ 
+    background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(209, 224, 215, 1) 63%, rgba(237, 221, 83, 1) 100%);
+    min-height: 100vh;
+    padding: 40px;
+    font-family: 'Segoe UI', sans-serif;
+}
+.sapMIBar
+ .sapMTBInactive
+ .sapMTB
+ .sapMTBNewFlex
+ .sapMTBStandard
+ .sapMTB-Auto-CTX
+ .sapUiSmallMargin1
+ {
+    background-color: transparent !important;
+}
+ 
+.customButton {
+     text-align: center !important;
+     background: transparent;
+ 
+     margin: 0 10px;
+   
+   
+}
+ 
+.toolbar_trans{
+    background-color: transparent;
+}
+ 
+.customInput1 {
+    width: 280px !important;
+    font-style: italic;
+ 
+}
+ 
+.sapMPageHeader {
+    background-color: transparent !important;
+    box-sizing: 100px;
+    width: 100px;
+    height: 100px;
+ 
+}
+ 
+/* Add Policy page*/
+ 
+.policy-page {
+    /* background-image: url("https://tse3.mm.bing.net/th/id/OIP.htjtG49XTtUyHUJhRCPypwHaE6?w=626&h=416&rs=1&pid=ImgDetMain&cb=idpwebp2&o=7&rm=3"); */
+    /* background-size: cover;          Cover the entire area */
+    background-size: contain;        /* Show full image without stretching */
+    background-repeat: no-repeat;     /* Prevent tiling */
+    background-position: top;      /* Center the image */
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+    /* background-color: white; */
+    background: #2A7B9B;
+    background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(209, 224, 215, 1) 63%, rgba(237, 221, 83, 1) 100%);
+}
+ 
+.form-wrapper {
+    padding: 2rem;
+    background-color: transparent;
+}
+ 
+.form-flexbox {
+    background-color: transparent !important;
+}
+ 
+.form-column {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    background-color: transparent;
+ 
+}
+ 
+.form-group {
+    margin-bottom: 1rem;
+    background-color: transparent;
+ 
+}
+ 
+.form-label {
+    width: 12rem;
+    font-weight: bold;
+    color: black;
+    font-size: 15px;
+ 
+}
+ 
+.form-textarea {
+    width: 150%;
+    height: 100%;
+    box-sizing: border-box;
+    resize: vertical;
+}
+ 
+ 
+ 
+.form-toolbar {
+    margin-top: 2rem;
+    padding: 0 2rem;
+    border-bottom: none !important;
+    /* box-shadow: none !important; */
+    background-color: transparent;
+ 
+}
+ 
+.form-button {
+    min-width: 8rem;
+ 
+ 
+}
+ 
+.footer {
+    margin-top: auto;
+    color: rgb(201, 188, 188);
+}
+ 
+ 
+/* myploicy page starts here */
+ 
+.customCardList0 {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    /* Prevent wrapping to new lines */
+    gap: 1.5rem;
+    padding: 1rem;
+    overflow-x: hidden;
+    /* Enable horizontal scrolling */
+    background: transparent;
+    border: none;
+    scroll-snap-type: x mandatory;
+}
+ 
+ 
+.applicationCard {
+    width: 200%;
+    padding: 10px;
+    margin: auto;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.5);
+    background-color: #ffffff;
+    height: 100%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    flex: 1 1 calc(33.333% - 1rem);
+    max-width: calc(33.333% - 1rem);
+ 
+}
+ 
+/* .applicationCard:hover {
+    transform: translateY(-5px);
+} */
+ 
+.cardHeader0 {
+    margin-bottom: 10px;
+    gap: 10px;
+}
+ 
+.cardTitle0 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: black;
+    /* A warm highlight color */
+    margin-bottom: 10px;
+    font-family: "Georgia", "Times New Roman", serif;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.4);
+    letter-spacing: 0.5px;
+    margin-top: 12px;
+}
+ 
+.highlightText0 {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #274479;
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 6px 10px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    font-family: "Segoe UI", "Roboto", sans-serif;
+    line-height: 1.4;
+}
+ 
+/* Status-Based Background Colors */
+ 
+ 
+.applicantIcon {
+    color: #5c6bc0;
+    margin-right: 10px;
+}
+ 
+ 
+.cardRow {
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    margin-top: 10px;
+    width: 100%;
+}
+ 
+.cardColumn {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 100%
+}
+ 
+.customFlexboxBackground {
+    border-radius: 8px;
+    /* Optional: rounded corners */
+    background-size: cover;
+    background-color: transparent!;
+    background-repeat: no-repeat;
+    background-position: center;
+ 
+ 
+}
+ 
+.statusText {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #333;
+    margin-top: 12px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    text-align: center;
+}
+ 
+ 
+/* Status-Based Background Colors for statusText */
+.statusText[data-status="Approved"] {
+    color: #2e7d32;
+    border-left: 5px solid #2e7d32;
+}
+ 
+.statusText[data-status="Pending"] {
+    color: #f9a825;
+    border-left: 5px solid #f9a825;
+}
+ 
+.statusText[data-status="Rejected"] {
+    color: #c62828;
+    border-left: 5px solid #c62828;
+}
+ 
+.highlightText0,
+.statusText,
+.cardTitle0 {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+ 
+ 
+/* .mypolicypg {} */
+ 
+/* Make background transparent for the responsive grid */
+.sapUiRespGrid,
+.sapUiRespGridHSpace0,
+.sapUiRespGridVSpace0,
+.sapUiFormResGridCont,
+.sapUiRespGridOverflowHidden,
+.sapUiRespGridMedia-Std-Desktop,
+.sapUiFormResGrid,
+.sapUiFormBackgrTranslucent {
+    background-color: transparent !important;
+}
+ 
+ 
+.searchBarContainer {
+    margin: 1rem 0;
+    gap: 0.5rem;
+}
+ 
+.searchButton {
+    /* background-color: black; */
+    color: white;
+}
+ 
+ 
+/* user detailsssss */
+ 
+ 
+.userProfilePage {
+    padding: 2rem;
+    gap: 2rem;
+    background-color: #f4f6f9;
+}
+ 
+.userProfileCard {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+ 
+.userProfileHeader {
+    gap: 2rem;
+}
+ 
+.userProfileInfo {
+    gap: 0.5rem;
+    width: 100%;
+    text-align: center;
+}
+ 
+.userProfileInfo HBox {
+    justify-content: center;
+}
+ 
+ 
+.userProfileUsername,
+.userProfileEmail,
+.userProfilePhone,
+.userProfileRole {
+    font-size: 1.1rem;
+    color: #333;
+}
+ 
+.userProfileStatusActive {
+    color: #2ecc71;
+    font-weight: bold;
+}
+ 
+.userProfileStatusLocked {
+    color: #e74c3c;
+    font-weight: bold;
+}
+ 
+.userPasswordCard {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    gap: 1rem;
+}
+ 
+.userPasswordTitle {
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+ 
+.userPasswordInput {
+    width: 100%;
+}
+ 
+.userPasswordButton {
+    margin-top: 1rem;
+    background-color: #3498db;
+    color: white;
+}
+ 
+ 
+.userStatsSection {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+}
+ 
+.userStatsLeft {
+    flex: 1;
+}
+ 
+ 
+.userStatsRight {
+    flex: 1;
+    padding: 0rem;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    max-width: 100%;
+    /* Ensures it doesn't overflow */
+    box-sizing: border-box;
+    /* Includes padding in width calculation */
+    margin-top: 1.5rem;
+}
+ 
+ 
+.chartTitle {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    text-align: center;
+    flex-direction: row;
+}
+ 
+.vizFrame {
+    border-radius: 8px;
+}
+ 
+ 
+.userAvatar {
+    margin-bottom: 1rem;
+    width: 100px;
+    height: 100px;
+    margin-left: 7rem;
+}
+ 
+ 
+.userDetailText {
+    font-size: 0.8rem;
+    color: #333;
+    margin-left: 0.5rem;
+}
+ 
+/* Enhanced user profile info styling */
+.userProfileInfo {
+    /* background: #f7f8fa; */
+    border-radius: 10px;
+    padding: 1.2rem 2rem;
+    box-shadow: 0 2px 8px rgba(44, 62, 80, 0.07);
+    margin-top: 1.2rem;
+    min-width: 320px;
+    align-items: flex-start;
+}
+ 
+.userProfileInfo HBox {
+    margin-bottom: 0.7rem;
+    align-items: center;
+}
+ 
+.userDetailText {
+    font-size: 1.08rem;
+    color: #2d2d2d;
+    font-weight: 700;
+    margin-left: 0.5rem;
+    letter-spacing: 0.01em;
+    /* background: #eae6f7; */
+    border-radius: 6px;
+    padding: 0.2rem 0.7rem;
+    min-width: 120px;
+    display: inline-block;
+}
+ 
+.userProfileLabel {
+    font-weight: 600;
+    color: #5c5470;
+    font-size: 1.08rem;
+    min-width: 110px;
+    text-align: right;
+    margin-right: 0.5rem;
+    letter-spacing: 0.01em;
+    font-family: 'Segoe UI', 'Arial', sans-serif;
+}
+ 
+.userProfileLeft {
+    align-items: flex-start !important;
+    margin-left: 1rem;
+}
+
+
+
+
+.data-sap-ui-fastnavgroup{
+    background: transparent !important;
+}
+
+/* applicantdetails view  */
+
+.customCardList10 {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    /* Prevent wrapping to new lines */
+    gap: 1.5rem;
+    padding: 1rem;
+    overflow-x: hidden;
+    /* Enable horizontal scrolling */
+    background: transparent;
+    border: none;
+    scroll-snap-type: x mandatory;
+}
+
+.applicationCard10 {
+    width: 200%;
+    padding: 12px;
+    margin: auto;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.5);
+    background-color: #ffffff;
+    height: 80%;
+    margin-top: 15px;
+    margin-bottom: 12px;
+    flex: 1 1 calc(33.333% - 1rem);
+    max-width: calc(33.333% - 1rem);
+ 
+}
+
+.cardHeader10 {
+    margin-bottom: 8px;
+    gap: 10px;
+}
+
+.applicantIcon1 {
+    color: #5c6bc0;
+    margin-right: 10px;
+}
+
+.cardRow10{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 2rem;
+    margin-top: 10px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.cardColumn10 {
+    flex: 1 1 45%;   /* Allow columns to shrink and grow */
+    display: flex;
+    min-width: 200px;
+    flex-direction: column;
+    gap: 6px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    width: 100%;
+    white-space: normal; /* Allow text to wrap */
+}
+
+.statusText10 {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #333;
+    margin-top: 12px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    text-align: center;
+}
+ 
+.buttonSpacing10 {
+    margin-right: 15px;
+}
+
+
+.adminPage.adminBackground {
+    background-color: lightblue;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+ 
+.highlightText0 {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #274479;
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 6px 10px;
+    border-radius: 6px;
+    margin-bottom: 7px;
+    font-family: "Segoe UI", "Roboto", sans-serif;
+    line-height: 1.4;
+    
+}
+
+
+
+.aboutUsPageVBox {
+    background: #2A7B9B;
+    background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(209, 224, 215, 1) 63%, rgba(237, 221, 83, 1) 100%);
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.aboutUsTitle {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    color: #2c3e50;
+}
+
+.aboutUsPanel {
+    background: #f9f9f9;
+    border-radius: 10px;
+    padding: 2rem;
+    margin-top: 1.5rem;
+    box-shadow: 0 2px 8px rgba(44, 62, 80, 0.08);
+}
+
+.aboutUsText {
+    font-size: 1.15rem;
+    line-height: 1.7;
+    color: #333;
+    white-space: pre-line;
+}
+
+.faqQuestion {
+    font-weight: bold;
+    color: #2c3e50;
+    margin-top: 1.2rem;
+    margin-bottom: 0.2rem;
+    font-size: 1.1rem;
+}
+
+.faqAnswer {
+    color: #333;
+    margin-bottom: 0.8rem;
+    font-size: 1rem;
+}

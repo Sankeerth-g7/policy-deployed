@@ -1,0 +1,23 @@
+<core:FragmentDefinition 
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:layout="sap.ui.layout">
+    <VBox class="footerContainer">
+    <HBox justifyContent="Center" class="footerLinksBox" >
+        <HBox justifyContent="SpaceAround" width="80%" class="footerLinks">
+        <Link text="About Us" class="footerLink" press=".onLinkPress" />
+        <Link text="Contact Us" class="footerLink" press=".onLinkPress"/>
+        <Link text="Terms  Conditions" class="footerLink" press=".onLinkPress"/>
+        <Link text="Privacy Policy" class="footerLink" press=".onLinkPress"/>
+        <Link text="FAQ" class="footerLink" press=".onLinkPress"/>
+        </HBox>
+    </HBox>
+    
+    <HBox justifyContent="Center" class="footerCopyrightBox">
+        <Text id="footerText" class="footerCopyright" text="© 2025 LTI Life Insurance Company Limited. All rights reserved."/>
+        
+        </HBox>
+
+    </VBox>
+</core:FragmentDefinition>
+

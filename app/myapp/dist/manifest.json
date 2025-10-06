@@ -1,0 +1,292 @@
+{
+  "_version": "1.65.0",
+  "sap.app": {
+    "id": "myapp",
+    "type": "application",
+    "i18n": {
+      "bundleUrl": "i18n/i18n.properties",
+      "supportedLocales": [
+        ""
+      ]
+    },
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.17.4",
+      "toolsId": "f81c4230-1e57-4f6b-ae3d-cff633c2f314"
+    },
+    "dataSources": {
+      "mainService": {
+        "uri": "/odata/v2/my/",
+        "type": "OData",
+        "settings": {
+          "annotations": [],
+          "odataVersion": "2.0"
+        }
+      }
+    },
+    "crossNavigation": {
+      "inbounds": {
+        "user-manage": {
+          "semanticObject": "user",
+          "action": "manage",
+          "title": "{{user-manage.flpTitle}}",
+          "signature": {
+            "parameters": {},
+            "additionalParameters": "allowed"
+          }
+        }
+      }
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": false,
+    "dependencies": {
+      "minUI5Version": "1.135.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "myapp.i18n.i18n",
+          "supportedLocales": [
+            ""
+          ]
+        }
+      },
+      "mainModel": {
+        "dataSource": "mainService",
+        "preload": true,
+        "settings": {
+          "operationMode": "Server",
+          "autoExpandSelect": true,
+          "earlyRequests": true
+        }
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "controlAggregation": "pages",
+        "controlId": "app",
+        "transition": "slide",
+        "type": "View",
+        "viewType": "XML",
+        "path": "myapp.view",
+        "async": true,
+        "viewPath": "myapp.view"
+      },
+      "routes": [
+        {
+          "name": "Routelogin",
+          "pattern": "",
+          "target": [
+            "Targetlogin"
+          ]
+        },
+        {
+          "name": "home",
+          "pattern": "home",
+          "target": [
+            "Targethome"
+          ]
+        },
+        {
+          "name": "AboutUs",
+          "pattern": "AboutUs",
+          "target": [
+            "TargetAboutUs"
+          ]
+        },
+        {
+          "name": "ContactUs",
+          "pattern": "ContactUs",
+          "target": [
+            "TargetContactUs"
+          ]
+        },
+        {
+          "name": "TermsConditions",
+          "pattern": "TermsConditions",
+          "target": [
+            "TargetTermsConditions"
+          ]
+        },
+        {
+          "name": "PrivacyPolicy",
+          "pattern": "PrivacyPolicy",
+          "target": [
+            "TargetPrivacyPolicy"
+          ]
+        },
+        {
+          "name": "FAQ",
+          "pattern": "FAQ",
+          "target": [
+            "TargetFAQ"
+          ]
+        },
+        {
+          "name": "Admin",
+          "pattern": "Admin",
+          "target": [
+            "TargetAdmin"
+          ]
+        },
+        {
+          "name": "viewPolicy",
+          "pattern": "viewPolicy",
+          "target": [
+            "TargetviewPolicy"
+          ]
+        },
+        {
+          "name": "myProfile",
+          "pattern": "myProfile",
+          "target": [
+            "TargetmyProfile"
+          ]
+        },
+        {
+          "name": "AddPolicy",
+          "pattern": "AddPolicy",
+          "target": [
+            "TargetAddPolicy"
+          ]
+        },
+        {
+          "name": "ApplicantDetails",
+          "pattern": "ApplicantDetails",
+          "target": [
+            "TargetApplicantDetails"
+          ]
+        },
+        {
+          "name": "myPolicy",
+          "pattern": "myPolicy",
+          "target": [
+            "TargetmyPolicy"
+          ]
+        },
+        {
+          "name": "PolicyDetails",
+          "pattern": "PolicyDetails",
+          "target": [
+            "TargetPolicyDetails"
+          ]
+        },
+        {
+          "name": "user",
+          "pattern": "user",
+          "target": [
+            "Targetuser"
+          ]
+        }
+      ],
+      "targets": {
+        "Targetlogin": {
+          "id": "login",
+          "name": "login"
+        },
+        "Targethome": {
+          "id": "home",
+          "name": "home"
+        },
+        "TargetAboutUs": {
+          "id": "AboutUs",
+          "name": "AboutUs"
+        },
+        "TargetContactUs": {
+          "id": "ContactUs",
+          "name": "ContactUs"
+        },
+        "TargetTermsConditions": {
+          "id": "TermsConditions",
+          "name": "TermsConditions"
+        },
+        "TargetPrivacyPolicy": {
+          "id": "PrivacyPolicy",
+          "name": "PrivacyPolicy"
+        },
+        "TargetFAQ": {
+          "id": "FAQ",
+          "name": "FAQ"
+        },
+        "TargetAdmin": {
+          "id": "Admin",
+          "name": "Admin"
+        },
+        "TargetviewPolicy": {
+          "id": "viewPolicy",
+          "name": "viewPolicy"
+        },
+        "TargetAddPolicy": {
+          "id": "AddPolicy",
+          "name": "AddPolicy"
+        },
+        "TargetApplicantDetails": {
+          "id": "ApplicantDetails",
+          "name": "ApplicantDetails"
+        },
+        "TargetmyProfile": {
+          "id": "myProfile",
+          "name": "myProfile"
+        },
+        "TargetmyPolicy": {
+          "id": "myPolicy",
+          "name": "myPolicy"
+        },
+        "TargetPolicyDetails": {
+          "id": "PolicyDetails",
+          "name": "PolicyDetails"
+        },
+        "Targetuser": {
+          "id": "user",
+          "name": "user"
+        }
+      }
+    },
+    "rootView": {
+      "viewName": "myapp.view.App",
+      "type": "XML",
+      "id": "App",
+      "async": true
+    }
+  }
+}

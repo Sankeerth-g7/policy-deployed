@@ -1,0 +1,91 @@
+<mvc:View controllerName="myapp.controller.user"
+    displayBlock="true"
+	xmlns:mvc="sap.ui.core.mvc"
+	xmlns="sap.m"
+	xmlns:core="sap.ui.core"
+	xmlns:viz="sap.viz.ui5.controls"
+	xmlns:viz.data="sap.viz.ui5.data"
+	xmlns:viz.feeds="sap.viz.ui5.controls.common.feeds">
+	<Page showHeader="false">
+		<VBox id="navbaruserContainer"/>
+		<content>
+			<VBox class="userProfilePage">
+				<!-- Profile Card -->
+				<VBox class="userProfileCard">
+					<HBox class="userProfileHeader" alignItems="Start" justifyContent="SpaceBetween">
+						<!-- Left Side: Avatar on Top and User Info Below -->
+						<VBox alignItems="Center" class="userProfileLeft">
+							<Avatar src="https://isobarscience.com/wp-content/uploads/2020/09/default-profile-picture1.jpg" displayShape="Circle" class="userAvatar" />
+							<VBox class="userProfileInfo" alignItems="Center">
+								<HBox>
+									<Label text="Username:" width="150px" class="userProfileLabel" />
+									<Text text="{userModel2>/username}" class="userDetailText"/>
+								</HBox>
+								<HBox >
+									<Label text="User Id:" width="150px" class="userProfileLabel" />
+									<Text text="{userModel2>/userId}" class="userDetailText"/>
+								</HBox>
+								<HBox>
+									<Label text="Email:" width="150px" class="userProfileLabel" />
+									<Text text="{userModel2>/email}" class="userDetailText"/>
+								</HBox>
+								<HBox>
+									<Label text="Phone:" width="150px" class="userProfileLabel" />
+									<Text text="{userModel2>/phone}" class="userDetailText"/>
+								</HBox>
+								<HBox>
+									<Label text="Role:" width="150px" class="userProfileLabel" />
+									<Text text="{userModel2>/role}" class="userDetailText"/>
+								</HBox>
+							</VBox>
+						</VBox>
+						<!-- Right Side: Pie Chart onhover need to show the count -->
+
+						<VBox class="userStatsRight">
+							<viz:VizFrame
+                                id="policyChart"
+                                uiConfig="{applicationSet:'fiori'}"
+                                vizType="pie"
+                                width="100%"
+                                height="300px"
+                                visible="{= ${policyModel>/hasPolicies} }">
+								<viz:dataset>
+									<viz.data:FlattenedDataset data="{policyModel>/statusData}">
+										<viz.data:dimensions>
+											<viz.data:DimensionDefinition name="Status" value="{status}" />
+										</viz.data:dimensions>
+										<viz.data:measures>
+											<viz.data:MeasureDefinition name="Count" value="{count}" />
+										</viz.data:measures>
+									</viz.data:FlattenedDataset>
+								</viz:dataset>
+								<viz:feeds>
+									<viz.feeds:FeedItem uid="size" type="Measure" values="Count"/>
+									<viz.feeds:FeedItem uid="color" type="Dimension" values="Status"/>
+									<viz.feeds:FeedItem uid="tooltip" type="Measure" values="Count"/>
+								</viz:feeds>
+							</viz:VizFrame>
+							<VBox visible="{= !${policyModel>/hasPolicies} }" class="noPoliciesBox" alignItems="Center" justifyContent="Center" height="300px">
+                                <Text text="No policies found for this user." class="noPoliciesText"/>
+                            </VBox>
+						</VBox>
+					</HBox>
+				</VBox>
+				<!-- Change Password Card -->
+				<VBox class="userPasswordCard">
+					<Text text="Change Password" class="userPasswordTitle" />
+					<Input placeholder="Current Password" type="Password" class="userPasswordInput" id="currentPasswordInput" />
+					<Input placeholder="New Password" type="Password" class="userPasswordInput" id="newPasswordInput"/>
+					<Input placeholder="Confirm New Password" type="Password" class="userPasswordInput" id="confirmPasswordInput" />
+					<Button text="Update Password" type="Emphasized" class="userPasswordButton" press="onChangePassword" />
+				</VBox>
+				<!-- Optional Stats Section -->
+				<HBox class="userStatsSection" justifyContent="SpaceBetween">
+					<VBox class="userStatsLeft">
+						<!-- Additional content can go here -->
+					</VBox>
+				</HBox>
+			</VBox>
+		</content>
+	</Page>
+</mvc:View>

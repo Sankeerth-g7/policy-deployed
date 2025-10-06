@@ -1,0 +1,38 @@
+<mvc:View controllerName="myapp.controller.home"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:layout="sap.ui.layout">
+
+<Page  showHeader="false"  class="fullPageBackground">
+
+<VBox id="navbarhomeContainer"/>
+
+    <!-- <VBox class="sapUiSmallMargin">
+    <Text text="Welcome to the LTI Life Insurance Portal!" class="welcomeText"/>
+    </VBox> -->
+<!-- Carousel and Text Side-by-Side -->
+    <HBox class="carouselTextContainer" >
+        <Carousel id="imageCarousel" height="475px" width="1360px" loop="true"  class="imageCarousel">
+        <pages>
+        <!-- <Panel  class="carouselItem"> -->
+        <Image src="images/jpgimage.jpg"  class="carouselImage"/>
+        <!-- <Text text="Secure your family's future today." class="carouselCaption"/>
+        </Panel > -->
+        <!-- <Panel class="carouselItem"> -->
+        <Image src="images/I036.jpg" class="carouselImage" />
+        <!-- <Text text="Invest in peace of mind with LTI Life." class="carouselCaption"/> -->
+        <!-- </Panel> -->
+        <!-- <Panel class="carouselItem"> -->
+        <Image src="images/I013.png" class="carouselImage"/>
+        <!-- <Text text="Your life, our promise." class="carouselCaption"/>
+            </Panel> -->
+        </pages>
+        </Carousel>
+</HBox>
+    <VBox id="FooterhomeContainer"/>
+
+    </Page>
+</mvc:View>
+
+
+

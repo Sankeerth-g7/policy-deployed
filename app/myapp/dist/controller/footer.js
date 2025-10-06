@@ -1,0 +1,2 @@
+sap.ui.define(["sap/ui/core/UIComponent","sap/ui/core/Component"],function(o,e){"use strict";return{onLinkPress:function(o){const n=o.getSource().getText();const t=e.getOwnerComponentFor(o.getSource());const a=t.getRouter();switch(n){case"About Us":a.navTo("AboutUs");break;case"Contact Us":a.navTo("ContactUs");break;case"Terms  Conditions":a.navTo("TermsConditions");break;case"Privacy Policy":a.navTo("PrivacyPolicy");break;case"FAQ":a.navTo("FAQ");break;default:sDialogContent="Information not available."}}}});
+//# sourceMappingURL=footer.js.map
